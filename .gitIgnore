@@ -1,5 +1,5 @@
 venv/
-tC.db
+tcanalyzer.db
 __pycache__/
 *.pyc
 *.pyo

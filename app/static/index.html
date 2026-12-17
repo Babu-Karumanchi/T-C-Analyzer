@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T&C Analyzer</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>T&C Analyzer</h1>
+    <p class="subtitle">
+      AI-powered Terms &amp; Conditions risk analyzer.
+    </p>
+
+    <section class="card">
+      <label for="url">Terms &amp; Conditions URL</label>
+      <input id="url" type="url" placeholder="https://example.com/terms" />
+
+      <label for="text">Or paste the text</label>
+      <textarea id="text" rows="8" placeholder="Paste Terms &amp; Conditions text here..."></textarea>
+
+      <label for="file">Or upload a text file</label>
+      <input id="file" type="file" accept=".txt,.md,.text" />
+
+      <button id="analyzeBtn">Analyze</button>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section id="reportSection" class="card hidden">
+      <h2>Analysis Report</h2>
+      <p class="disclaimer">
+        This analysis is AI-generated, intended for informational purposes only,
+        and does not constitute legal advice.
+      </p>
+
+      <div class="filters">
+        <label>
+          Risk level:
+          <select id="riskFilter">
+            <option value="">All</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </label>
+
+        <label>
+          Category:
+          <select id="categoryFilter">
+            <option value="">All</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="clauses"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

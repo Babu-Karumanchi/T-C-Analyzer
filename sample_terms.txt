@@ -1,0 +1,22 @@
+SAMPLE APP TERMS OF SERVICE
+
+1. Acceptance of Terms
+By accessing or using Sample App, you agree to be bound by these Terms of Service. If you do not agree, you must not use the service.
+
+2. Mandatory Arbitration
+You and Sample App agree that any dispute arising out of or relating to these Terms shall be resolved exclusively through final and binding arbitration, and you waive your right to a jury trial and your right to participate in any class action lawsuit.
+
+3. Data Sharing
+We may share your personal information with third-party advertisers, analytics providers, and business partners for marketing and commercial purposes, and we may sell your personal information to third parties.
+
+4. Automatic Renewal
+Your subscription will automatically renew at the end of each billing period unless you cancel at least 30 days before the renewal date. Fees are non-refundable once charged.
+
+5. Unilateral Changes
+Sample App reserves the right to modify these Terms at any time without prior notice. Your continued use of the service after any such modification constitutes your acceptance of the new Terms.
+
+6. Limitation of Liability
+To the maximum extent permitted by law, Sample App shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the service.
+
+7. Cookies
+We use cookies to remember your preferences and to measure traffic on our website.
